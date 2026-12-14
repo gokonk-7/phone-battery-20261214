@@ -1,0 +1,8 @@
+kit/
+kit.tar.gz
+competition.json
+requirements.json
+output/
+__pycache__/
+transcripts.tar.gz
+SUBMIT.md
