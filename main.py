@@ -49,10 +49,11 @@ CANDIDATES = [
     # three ignored warnings, which the brief reads as filler.
     "You ignored me at 20%, 10%, and 5%, so at 3% I'm ignoring "
     "your boarding pass. We both learned it from you.",
-    # 6. The Wi-Fi check. A true everyday absurdity, but the wording
-    # needs a second read, and economy is judged.
-    "You spent my last 4% checking whether the Wi-Fi was down, "
-    "on the phone that needed the Wi-Fi to check.",
+    # 6. The Wi-Fi check. A true everyday absurdity, tightened on
+    # revision, but it still needs a second read, and economy is
+    # judged -- so it stays last.
+    "You spent my last 4% checking if the Wi-Fi was down, on the "
+    "phone that needed Wi-Fi to check.",
 ]
 
 # Rubric weights, in the judge brief's order.
